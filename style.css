@@ -1,6 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
 
-/* CSS Variables / Theme */
+
 
 :root {
   --bg: #000;
@@ -27,7 +27,7 @@ body.light {
   --shadow-color: rgba(0, 0, 0, 0.2);
 }
 
-/* Global Reset & Base Styles */
+
 *,
 *::before,
 *::after {
@@ -52,7 +52,7 @@ body {
     color 0.3s ease;
 }
 
-/* Header & Logo */
+
 .header {
   position: fixed;
   top: 0;
@@ -81,7 +81,7 @@ body {
   transform: scale(1.2);
 }
 
-/* Desktop Navigation */
+
 .navbar ul {
   display: flex;
   list-style: none;
@@ -103,15 +103,26 @@ body {
   transform: scale(1.1);
 }
 
-/* Icons: Menu & Theme/ */
+
 #theme-toggle {
   font-size: 2.5rem;
   color: var(--text);
   margin-left: 2rem;
+  padding: 0.5rem;
+  border: 0;
+  background: transparent;
   transition:
     transform 0.3s ease,
     color 0.3s ease;
   cursor: pointer;
+}
+
+#theme-toggle:focus-visible,
+#menu-btn:focus-visible,
+.social-icons a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 4px;
+  border-radius: 0.4rem;
 }
 
 #theme-toggle:hover {
@@ -123,9 +134,12 @@ body {
   position: relative;
   width: 30px;
   height: 22px;
-  display: flex;
+  display: none;
   flex-direction: column;
   justify-content: space-between;
+  padding: 0;
+  border: 0;
+  background: transparent;
   cursor: pointer;
   color: var(--text);
 }
@@ -141,7 +155,11 @@ body {
 
 /* Mobile Navigation */
 @media (max-width: 990px) {
-  /* Hamburger → X */
+  #menu-btn {
+    display: flex;
+  }
+
+  
   #menu-btn.open span:nth-child(1) {
     transform: rotate(45deg) translateY(9px);
   }
@@ -152,7 +170,7 @@ body {
     transform: rotate(-45deg) translateY(-9px);
   }
 
-  /* Mobile navbar */
+  
   .navbar {
     position: absolute;
     top: 100%;
@@ -194,7 +212,7 @@ body {
   }
 }
 
-/* Reveal Animations */
+
 .reveal {
   opacity: 0;
   transform: translateY(60px);
@@ -206,13 +224,13 @@ body {
   transform: translateY(0);
 }
 
-/* Sections & Layout */
+
 section {
   min-height: 100vh;
   padding: 5rem 10%;
 }
 
-/* Profile layout */
+
 .profile {
   display: flex;
   align-items: center;
@@ -221,29 +239,25 @@ section {
 }
 
 .site-note {
-  width: min(80%, 900px);
-  margin: 2.5rem auto 0;
-  padding: 2.4rem 3rem;
+  width: min(78%, 720px);
+  margin: 2rem auto 0;
+  padding: 1.8rem 2.4rem;
   text-align: center;
   background: var(--nav-bg);
   border: 1px solid var(--primary);
-  border-radius: 1.2rem;
-  box-shadow: 0 8px 24px var(--shadow-color);
+  border-radius: 1rem;
 }
 
 .site-note p {
-  margin-bottom: 1.2rem;
-  font-size: 1.6rem;
-  line-height: 1.6;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  line-height: 1.5;
 }
 
 .site-note a {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.8rem;
   color: var(--primary);
-  font-size: 1.6rem;
-  font-weight: 700;
+  font-size: 1.5rem;
+  font-weight: 600;
   text-decoration: none;
   transition:
     color 0.3s ease,
@@ -280,7 +294,7 @@ section {
   }
 }
 
-/* Headings */
+
 .profile h1 {
   margin-top: 5rem;
   font-size: 6rem;
@@ -288,7 +302,7 @@ section {
   line-height: 1.2;
 }
 
-/* Text blocks */
+
 .profile-section {
   display: flex;
   flex-direction: column;
@@ -316,7 +330,7 @@ section {
   }
 }
 
-/* Profile Images & Videos */
+
 .profile img {
   width: 300px;
   max-width: 90%;
@@ -350,7 +364,7 @@ section {
   }
 }
 
-/* Social Icons*/
+
 .social-icons {
   display: flex;
   justify-content: space-evenly;
@@ -372,7 +386,6 @@ section {
   transform: scale(1.5);
 }
 
-/*Buttons - FIXED COLOR CONFLICT*/
 .btn {
   display: inline-block;
   padding: 2rem;
@@ -401,7 +414,6 @@ section {
   outline-offset: 4px;
 }
 
-/*Typing Effect*/
 .typing-text {
   font-size: 3rem;
   font-weight: 600;
@@ -435,7 +447,7 @@ section {
   }
 }
 
-/*Additional Theme-Safe Elements*/
+
 video {
   background: var(--nav-bg);
 }

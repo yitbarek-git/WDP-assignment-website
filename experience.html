@@ -76,9 +76,20 @@
       #time {
         color: #fff;
       }
+      .back-link {
+        display: inline-block;
+        margin-bottom: 2rem;
+        color: #16e016;
+        text-decoration: none;
+      }
+      .back-link:hover,
+      .back-link:focus-visible {
+        text-decoration: underline;
+      }
     </style>
   </head>
   <body>
+    <a class="back-link" href="index.html">Back to Home</a>
     <h2>About me</h2>
     <p class="description">
       I am a Software Engineering student and educational content creator on
@@ -89,20 +100,23 @@
     </p>
     <h3 class="explore-links">You can explore my work</h3>
     <div class="my-links">
-      <a href="https://www.youtube.com/@aplusacademy1" target="_blank">
+      <a href="https://www.youtube.com/@aplusacademy1" target="_blank" rel="noopener noreferrer">
         <i class="fab fa-youtube"></i> YouTube
       </a>
-      <a href="https://www.youtube.com/@yitbarekk" target="_blank">
+      <a href="https://www.youtube.com/@yitbarekk" target="_blank" rel="noopener noreferrer">
         <i class="fab fa-youtube"></i> YouTube(2nd channel)
       </a>
-      <a href="https://github.com/yitbarek-git" target="_blank">
+      <a href="https://github.com/yitbarek-git" target="_blank" rel="noopener noreferrer">
         <i class="fab fa-github"></i> GitHub
       </a>
-      <a href="https://t.me/Yitbarek_2" target="_blank">
+      <a href="https://t.me/Yitbarek_2" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-linkedin"></i> LinkedIn
+      </a>
+      <a href="https://t.me/Yitbarek_2" target="_blank" rel="noopener noreferrer">
         <i class="fa-brands fa-telegram"></i> Telegram
       </a>
     </div>
-    <button id="btn">thanks</button>
+    <button type="button" id="btn">thanks</button>
     <p id="time"></p>
 
     <script>

@@ -8,6 +8,9 @@ menuButton.addEventListener("click", function(event) {
   event.stopPropagation();
   navigationMenu.classList.toggle("active");
   menuButton.classList.toggle("open");
+  const isMenuOpen = navigationMenu.classList.contains("active");
+  menuButton.setAttribute("aria-expanded", isMenuOpen ? "true" : "false");
+  menuButton.setAttribute("aria-label", isMenuOpen ? "Close menu" : "Open menu");
   profileSection.style.marginTop = navigationMenu.classList.contains("active")
     ? navigationMenu.scrollHeight + "px"
     : "0";
@@ -19,6 +22,8 @@ document.addEventListener("click", function(event) {
   if (!header.contains(event.target)) {
     navigationMenu.classList.remove("active");
     menuButton.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Open menu");
     profileSection.style.marginTop = "0";
   }
 });
@@ -28,6 +33,8 @@ window.addEventListener("scroll", function() {
   if (window.innerWidth <= 1000) {
     navigationMenu.classList.remove("active");
     menuButton.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Open menu");
     profileSection.style.marginTop = "0";
   }
 
@@ -70,12 +77,16 @@ const body = document.body;
 if (localStorage.getItem("theme") === "light") {
   body.classList.add("light");
   themeToggle.classList.replace("fa-moon", "fa-sun");
+  themeToggle.setAttribute("aria-label", "Toggle dark mode");
+  themeToggle.title = "Toggle dark mode";
 }
 
 themeToggle.addEventListener("click", function() {
   body.classList.toggle("light");
   const isLightMode = body.classList.contains("light");
   themeToggle.classList.replace(isLightMode ? "fa-moon" : "fa-sun", isLightMode ? "fa-sun" : "fa-moon");
+  themeToggle.setAttribute("aria-label", isLightMode ? "Toggle dark mode" : "Toggle light mode");
+  themeToggle.title = isLightMode ? "Toggle dark mode" : "Toggle light mode";
   localStorage.setItem("theme", isLightMode ? "light" : "dark");
 });
 

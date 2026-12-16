@@ -4,10 +4,10 @@
 
 **A clean, responsive personal developer website built with vanilla HTML, CSS, and JavaScript.**
 
-[![HTML5](https://shields.io)](https://mozilla.org)
-[![CSS3](https://shields.io)](https://mozilla.org)
-[![JavaScript](https://shields.io)](https://mozilla.org)
-[![Font Awesome](https://shields.io)](https://fontawesome.com)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Font Awesome](https://img.shields.io/badge/Font_Awesome-528DD7?style=for-the-badge&logo=fontawesome&logoColor=white)](https://fontawesome.com)
 
 [🔗 View Full Portfolio](https://yitbarekk.vercel.app/) · [🐙 GitHub Profile](https://github.com/yitbarek-git)
 
@@ -37,21 +37,3 @@ This project is a personal developer portfolio created as a practical assignment
 ├── profile.png         # Profile avatar & favicon
 ├── poster.png          # Video thumbnail poster
 └── demo-video.mp4      # Project showcase video
-```
-
-## 🚀 Getting Started
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com
-   ```
-2. **Open the project:**
-   Navigate to the project folder and open `index.html` in any modern web browser.
-
----
-
-<div align="center">
-
-Built by **[Yitbarek K.](https://github.com/yitbarek-git)** · [LinkedIn](https://www.linkedin.com/in/yitbarekk/) · [YouTube](https://www.youtube.com/@aplusacademy1)
-
-</div>

@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # 🌐 Personal Portfolio — WDP Assignment
@@ -9,7 +10,8 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Font Awesome](https://img.shields.io/badge/Font_Awesome-528DD7?style=for-the-badge&logo=fontawesome&logoColor=white)](https://fontawesome.com)
 
-[🔗 View Full Portfolio](https://yitbarekk.vercel.app/) · [🐙 GitHub Profile](https://github.com/yitbarek-git)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://yitbarekk.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yitbarek-git)
 
 </div>
 
@@ -37,3 +39,22 @@ This project is a personal developer portfolio created as a practical assignment
 ├── profile.png         # Profile avatar & favicon
 ├── poster.png          # Video thumbnail poster
 └── demo-video.mp4      # Project showcase video
+```
+
+## 🚀 Getting Started
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/yitbarek-git/WDP-assignment-website.git
+   ```
+2. **Open the project:**
+   Navigate to the project folder and open `index.html` in any modern web browser.
+
+---
+
+<div align="center">
+
+Built by **[Yitbarek K.](https://github.com/yitbarek-git)** · [LinkedIn](https://www.linkedin.com/in/yitbarekk/) · [YouTube](https://www.youtube.com/@aplusacademy1)
+
+</div>
+```

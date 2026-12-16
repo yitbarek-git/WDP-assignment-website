@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # 🌐 Personal Portfolio — WDP Assignment
@@ -17,17 +16,17 @@
 
 ---
 
-## 📖 Overview
+## 👋 Hey, welcome!
 
-This project is a personal developer portfolio created as a practical assignment for my **Web Design and Programming (WDP)** coursework. It showcases my background, education, experience, and social links in an accessible, user-friendly interface.
+This is my personal portfolio — a project I built for my **Web Design and Programming (WDP)** coursework. It's where I get to show a bit of who I am: my background, what I've studied, what I've worked on, and where to find me online. I kept it accessible and easy to navigate because a portfolio should feel like a conversation, not a maze.
 
-## ✨ Key Features
+## ✨ What's inside
 
-- 🌓 **Dark / Light Mode Toggle:** Interactive theme switcher for comfortable viewing.
-- ⌨️ **Dynamic Typing Effect:** Animated role introduction in the hero section.
-- 📱 **Responsive Navigation:** Mobile-friendly hamburger menu and adaptive layout.
-- 🎥 **Embedded Media:** Integrated HTML5 demo video player with custom poster preview.
-- ✨ **Scroll Reveal Animations:** Smooth visual transitions as sections enter the viewport.
+- 🌓 **Dark / Light Mode Toggle** — flip between themes whenever your eyes need a break.
+- ⌨️ **Dynamic Typing Effect** — a little animated intro in the hero section that types out my roles.
+- 📱 **Responsive Navigation** — hamburger menu on mobile, smooth layout everywhere else.
+- 🎥 **Embedded Media** — an HTML5 video player with a custom poster preview.
+- ✨ **Scroll Reveal Animations** — sections gently fade in as you scroll.
 
 ## 📂 Project Structure
 
@@ -43,18 +42,39 @@ This project is a personal developer portfolio created as a practical assignment
 
 ## 🚀 Getting Started
 
-1. **Clone the repository:**
+Want to run it locally? It's about as simple as it gets:
+
+1. **Clone the repo:**
    ```bash
    git clone https://github.com/yitbarek-git/WDP-assignment-website.git
    ```
-2. **Open the project:**
-   Navigate to the project folder and open `index.html` in any modern web browser.
+2. **Open it up:**
+   Head into the project folder and double-click `index.html` — any modern browser will do the trick. No build tools, no setup, just open and go.
+
+## 🙏 Thank you
+
+A big thank-you to my instructor for the guidance, feedback, and patience throughout this course. This project wouldn't have come together without the push and support:
+
+**[Bizuayehu Tadege](https://www.linkedin.com/in/bizuayehu-tadege-653020207/)**  
+Lecturer at Bahir Dar University
+
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bizuayehu-tadege-653020207/)
 
 ---
 
 <div align="center">
 
-Built by **[Yitbarek K.](https://github.com/yitbarek-git)** · [LinkedIn](https://www.linkedin.com/in/yitbarekk/) · [YouTube](https://www.youtube.com/@aplusacademy1)
+### 💬 Let's talk
+
+Got feedback, spotted something I could do better, or just want to say hi? I'm always up for a chat — don't be a stranger.
+
+[![Email Me](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yitbarekcontact@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yitbarekk/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@aplusacademy1)
+
+---
+
+Built with ☕ and a lot of curiosity by **[Yitbarek K.](https://github.com/yitbarek-git)**
 
 </div>
 ```
